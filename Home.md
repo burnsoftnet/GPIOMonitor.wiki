@@ -12,6 +12,10 @@ copy to your linux machine, then make the script executable, use the command bel
 
 > chmod 777 gpiomon.sh 
 
+of
+
+> chmod +x gpiomon.sh
+
 ## Refresh every 5 seconds Example:
 > ./gpiomon.sh 5
 
